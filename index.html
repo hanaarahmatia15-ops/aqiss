@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Capriclawz Nail Art</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#">Capriclawz</a>
+    <a href="profile.html">Profil</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h1>Capriclawz Nail Art</h1>
+    <a href="profile.html" class="btn-custom">Lihat Profil</a>
+  </div>
+</section>
+
+<!-- LAYANAN -->
+<section class="container my-5">
+  <div class="row text-center">
+  <div class="col-md-4">
+    <div class="card p-3">
+      <h4>Basic Nail Art</h4>
+      <p>Desain simpel</p>
+      <a href="basic.html" class="btn-custom">Lihat Galeri</a>
+    </div>
+  </div>
+
+  <div class="col-md-4">
+    <div class="card p-3">
+      <h4>Detail Nail Art</h4>
+      <p>Cat eye, 3D, Chrome</p>
+      <a href="detail.html" class="btn-custom">Lihat Galeri</a>
+    </div>
+  </div>
+
+  <div class="col-md-4">
+    <div class="card p-3">
+      <h4> Nail Tips</h4>
+      <p>Press On nails</p>
+      <a href="request.html" class="btn-custom">Lihat Galeri</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- TABEL HARGA -->
+<section class="container my-5">
+  <h2 class="section-title">Pricelist</h2>
+  <table class="table table-bordered text-center">
+    <tr>
+      <th>Layanan</th>
+      <th>Harga</th>
+    </tr>
+    <tr>
+      <td>Basic Nail Art</td>
+      <td>Rp50.000</td>
+    </tr>
+    <tr>
+      <td>Detail nailart</td>
+      <td>Rp75.000</td>
+    </tr>
+    <tr>
+      <td>Extention Basic Nailart</td>
+      <td>Rp75.000</td>
+    </tr>
+    <tr>
+      <td>Extention Detail Nailar</td>
+      <td>Rp90.000</td>
+    </tr>
+    <tr>
+      <td>+Add Charm </td>
+      <td>Rp0 - Rp5000(1pcs)</td>
+    </tr>
+    <tr>
+      <td>Remove Nailart </td>
+      <td>Rp3.000 (Per Jari)</td>
+    </tr>
+    <tr>
+      <td>Remove Nailart Extention </td>
+      <td>Rp5.000 (Per Jari)</td>
+    </tr>
+    <tr>
+      <td> Nail Tips </td>
+      <td>Start Rp50.000</td>
+    </tr>
+  </table>
+</section>
+
+<!-- GOOGLE MAPS (GPS) -->
+<section class="container my-5">
+  <h2 class="section-title">Lokasi Kami</h2>
+
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1674.5102119043488!2d114.87214333774789!3d-3.428126451310122!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zM8KwMjUnNDIuMCJTIDExNMKwNTInMjAuOSJF!5e0!3m2!1sid!2sid!4v1768122850392!5m2!1sid!2sid"
+    width="100%"
+    height="300"
+    style="border:0;"
+    allowfullscreen
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</section>
+
+<footer>
+  <p>© 2026 Capriclawz Nail Art</p>
+</footer>
+
+<button id="musicBtn" onclick="playMusic()">🎵</button>
+
+<audio id="bgMusic" loop>
+  <source src="laguu.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function playMusic() {
+  const music = document.getElementById("bgMusic");
+  music.play();
+  document.getElementById("musicBtn").style.display = "none";
+}
+</script>
+
+
+</body>
+</html>
